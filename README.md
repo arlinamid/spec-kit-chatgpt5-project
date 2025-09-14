@@ -125,7 +125,7 @@ This project is inspired by and builds upon the excellent work of the [Spec Kit]
 
 MIT License
 
-Copyright (c) 2024 AGENTIC-5 Prompt Pack
+Copyright (c) 2025 AGENTIC-5 Prompt Pack
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
